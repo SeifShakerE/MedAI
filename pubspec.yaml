@@ -1,0 +1,30 @@
+name: medai00
+description: "Bone Metastasis Detection App"
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter_html: ^3.0.0-beta.2
+  flutter:
+    sdk: flutter
+  go_router: ^14.0.0
+  provider: ^6.1.0
+  http: ^1.2.0
+  dio: ^5.4.0
+  image_picker: ^1.0.7
+  shared_preferences: ^2.2.3
+  google_fonts: ^6.2.0
+  flutter_markdown: ^0.7.3
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  fluttertoast: ^8.2.5
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  percent_indicator: ^4.2.3
+  lottie: ^3.1.0
+  flutter_animate: ^4.5.0
+  flutter_image_compress: ^2.2.0
+
+flutter:
+  uses-material-design: true
